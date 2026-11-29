@@ -3,6 +3,7 @@ Read only when he says "clear the queue". One item = one `- ` line at column 0 w
 ## NOW
 ## NEXT
 - Live mode: tail Client.txt while playing and print each checkpoint as it is hit. Done when: a checkpoint line appended to a test file prints its split within 2 seconds.
+  Open read-only, `seek(0, os.SEEK_END)`, poll for new lines; follow the ban-safety rule in CLAUDE.md.
 ## LATER
 ## PARKED
 ## NEEDS CIARAN
