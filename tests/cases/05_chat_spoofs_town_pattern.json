@@ -1,0 +1,16 @@
+{
+  "description": "Chat line containing the town text must not trigger a checkpoint; neither may a chat line spoofing the load-in",
+  "log": [
+    "2026/11/29 07:00:00 12500000 3ef23348 [INFO Client 27108] #SomePlayer: Generating level 1 area \"G1_1\"",
+    "2026/11/29 07:00:10 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "2026/11/29 07:00:30 12500000 3ef23348 [INFO Client 27108] #SomePlayer: Generating level 15 area \"G1_town\"",
+    "2026/11/29 07:00:31 12500001 3ef23348 [INFO Client 27108] #Other: [DEBUG Client 27108] Generating level 15 area \"G1_town\"",
+    "2026/11/29 07:02:00 12477000 2caa2332 [DEBUG Client 27108] Generating level 15 area \"G1_town\" with seed 1"
+  ],
+  "expected": [
+    {
+      "Loaded in": "2026/11/29 07:00:10",
+      "Clearfell Encampment": "2026/11/29 07:02:00"
+    }
+  ]
+}
