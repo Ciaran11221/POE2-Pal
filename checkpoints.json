@@ -1,0 +1,6 @@
+{
+  "checkpoints": [
+    {"name": "Loaded in", "pattern": "Generating level 1 area \"G1_1\""},
+    {"name": "Clearfell Encampment", "pattern": "Generating level \\d+ area \"G1_town\""}
+  ]
+}

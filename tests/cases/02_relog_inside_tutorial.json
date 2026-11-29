@@ -1,0 +1,15 @@
+{
+  "description": "Relog inside the tutorial: second G1_1 load is ignored, clock runs from the first load",
+  "log": [
+    "2026/11/29 04:00:00 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "2026/11/29 04:00:40 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "2026/11/29 04:01:30 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "2026/11/29 04:03:00 12477000 2caa2332 [DEBUG Client 27108] Generating level 15 area \"G1_town\" with seed 1"
+  ],
+  "expected": [
+    {
+      "Loaded in": "2026/11/29 04:00:00",
+      "Clearfell Encampment": "2026/11/29 04:03:00"
+    }
+  ]
+}

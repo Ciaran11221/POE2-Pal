@@ -1,0 +1,21 @@
+{
+  "description": "Malformed lines are skipped: no timestamp, bad date, missing Client tag, empty line, binary-ish bytes",
+  "log": [
+    "",
+    "garbage without a timestamp",
+    "Generating level 1 area \"G1_1\"",
+    "2026/13/45 99:99:99 1 2 [DEBUG Client 1] Generating level 1 area \"G1_1\"",
+    "2026/11/29 09:00:00 1 2 [DEBUG] Generating level 1 area \"G1_1\"",
+    "2026/11/29 09:00:00 1 2 Generating level 1 area \"G1_1\"",
+    "2026/11/29 09:00:05 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "��\u0000\u0001 binary-ish �",
+    "2026/11/29 09:01:00 1 2 [INFO] Generating level 15 area \"G1_town\"",
+    "2026/11/29 09:02:00 12477000 2caa2332 [DEBUG Client 27108] Generating level 15 area \"G1_town\" with seed 1"
+  ],
+  "expected": [
+    {
+      "Loaded in": "2026/11/29 09:00:05",
+      "Clearfell Encampment": "2026/11/29 09:02:00"
+    }
+  ]
+}

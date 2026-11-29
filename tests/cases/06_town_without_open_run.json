@@ -1,0 +1,9 @@
+{
+  "description": "Town entry with no open run (old character) is ignored; no run is created",
+  "log": [
+    "2026/11/29 08:00:00 12477000 2caa2332 [DEBUG Client 27108] Generating level 15 area \"G1_town\" with seed 1",
+    "2026/11/29 08:05:00 12477000 2caa2332 [DEBUG Client 27108] Generating level 20 area \"G1_town\" with seed 1",
+    "2026/11/29 08:06:00 12345690 7fbd1225 [INFO Client 27108] [SCENE] Set Source [The Riverbank]"
+  ],
+  "expected": []
+}

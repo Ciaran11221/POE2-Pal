@@ -1,0 +1,13 @@
+{
+  "description": "Unfinished run at end of file: Clearfell Encampment is null",
+  "log": [
+    "2026/11/29 06:00:00 12345678 2caa2332 [DEBUG Client 27108] Generating level 1 area \"G1_1\" with seed 3195225134",
+    "2026/11/29 06:00:05 12345690 7fbd1225 [INFO Client 27108] [SCENE] Set Source [The Riverbank]"
+  ],
+  "expected": [
+    {
+      "Loaded in": "2026/11/29 06:00:00",
+      "Clearfell Encampment": null
+    }
+  ]
+}
