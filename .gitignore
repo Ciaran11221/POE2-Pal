@@ -1,0 +1,9 @@
+# Real game logs hold other players' names, chat and server IPs: never commit them.
+Client.txt
+*.log
+logs/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
