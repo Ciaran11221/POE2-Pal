@@ -10,6 +10,7 @@
 | `.gitignore` | Ignored files (real logs etc.) | Adding ignore rules |
 | `poe2pal.py` | Log parser, timer and CLI table | Changing parsing or output |
 | `checkpoints.json` | Checkpoint names and regex patterns | Adding or editing a checkpoint |
+| `.github/workflows/test.yml` | CI: runs the unit tests on every push and PR | Changing CI |
 | `tests/test_poe2pal.py` | Test runner over the case files | Changing test mechanics |
 | `tests/build_index.py` | Builds `tests/cases/INDEX.md` | After adding or editing a case |
 | `tests/cases/INDEX.md` | Generated list of cases | Looking for an existing case |
