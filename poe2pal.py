@@ -176,7 +176,7 @@ def main(argv=None):
     shown = runs
     first_number = 1
     if args.last is not None and args.last >= 0:
-        shown = runs[len(runs) - args.last:] if args.last else []
+        shown = runs[max(0, len(runs) - args.last):] if args.last else []
         first_number = len(runs) - len(shown) + 1
     if shown:
         print(format_table(shown, checkpoints, first_number))
