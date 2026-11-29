@@ -28,3 +28,4 @@
 - A new checkpoint = a new row in `checkpoints.json` plus at least one case in `tests/cases/` that reaches it (the test fails otherwise), then `python tests/build_index.py`.
 - Checkpoint patterns are Python regex `re.match`-ed (anchored) against the message after the `[LEVEL Client N] ` tag, so chat lines cannot trigger them.
 - Times are wall clock from log timestamps.
+- Ban safety: the script stays passive. It opens `Client.txt` read-only and never writes, truncates or locks it. It never attaches to the game process, reads its memory, hooks its window, or sends keys, clicks or chat. Any display is a separate window or the terminal. A plain read leaves the file open to other writers (checked 29 Nov 2026: another process appended while Python held it open).
