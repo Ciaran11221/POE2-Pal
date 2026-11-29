@@ -13,9 +13,12 @@ python poe2pal.py
 Example output (made-up times):
 
 ```text
-Run  Start     Tutorial -> Clearfell Encampment
-1    18:02:11  00:21:40
-2    19:40:05  00:19:12
+Run                Start  Clearfell Encampment  Total
+  1  2026/01/05 18:02:11                  2:31   2:31
+  2  2026/01/05 19:40:05                  1:58   1:58
+2 runs (2 finished)
 ```
+
+Each column after `Start` is the time since the previous checkpoint. `Total` is the time from load-in to the last checkpoint reached. `--last N` shows only the newest N runs.
 
 Checkpoints live in `checkpoints.json`.
